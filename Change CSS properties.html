@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #div{
+            border: 1px solid blue;
+            width: 100px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Change the CSS properties of the div by clicking the Change</h2>
+    <div id="div">hello world</div>
+
+    <button onclick="changeStyle()">Change</button>
+
+    <script>
+        function changeStyle() {
+            var div = document.getElementById("div");
+            div.style.color = "red";
+        }
+    </script>
+</body>
+</html>
